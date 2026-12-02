@@ -2,7 +2,7 @@
 
 In this folder you **use** an SDK instead of building one.
 
-[`solarkit`](https://github.com/repowerednl/solarkit) is a small Python package that
+[`solarkit`](https://github.com/McButterscotch/solarkit) is a small Python package that
 stores *methods* for solar calculations: yield, savings, payback, CO₂.
 It doesn't know who you are or what question you're answering. That part is up to you.
 
@@ -26,13 +26,13 @@ pip install -r requirements.txt
 `requirements.txt` contains a single line that installs the SDK straight from GitHub:
 
 ```
-solarkit @ git+https://github.com/repowerednl/solarkit.git
+solarkit @ git+ssh://git@github.com/McButterscotch/solarkit.git
 ```
 
 You can also install it on its own:
 
 ```bash
-pip install git+https://github.com/repowerednl/solarkit.git
+pip install git+ssh://git@github.com/McButterscotch/solarkit.git
 ```
 
 Check that it works:
@@ -67,5 +67,5 @@ with the same SDK.
 ## Tips
 
 - Read what a function expects: `python -c "import solarkit; help(solarkit.lifetime_yield_kwh)"`
-- The function overview is in the [solarkit README](https://github.com/repowerednl/solarkit#whats-inside).
+- The function overview is in the [solarkit README](https://github.com/McButterscotch/solarkit#whats-inside).
 - If you get a `ValueError`, read the message. The SDK is telling you an input makes no sense.
