@@ -18,10 +18,23 @@ You need Python 3.9 or newer and git.
 
 ```bash
 cd solarkit-analysis
+source setup.sh
+```
+
+[`setup.sh`](setup.sh) creates a `.venv`, activates it, installs everything in
+`requirements.txt` and checks that `solarkit` can be imported.
+Use `source` rather than `./setup.sh` so you stay inside the `.venv` afterwards.
+It's safe to run again.
+
+<details>
+<summary>Prefer to do it by hand, or on Windows?</summary>
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+</details>
 
 `requirements.txt` contains a single line that installs the SDK straight from GitHub:
 
