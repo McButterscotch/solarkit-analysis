@@ -1,0 +1,1 @@
+solarkit @ git+https://github.com/repowerednl/solarkit.git
